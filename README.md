@@ -9,9 +9,9 @@
 ### Latest news / Dernières nouvelles (in French)
 
 <!-- BLOG-POST-LIST:START -->
+- [Ah oui, quand même !](https://open-time.net/post/2026/12/02/Ah-oui-quand-meme-)
+- [De retour à l’opéra, bientôt](https://open-time.net/post/2026/12/01/De-retour-a-lopera-bientot)
 - [Et une barrette, une](https://open-time.net/post/2026/11/30/Et-une-barrette-une)
 - [Calendrier de l’après, semaine 48](https://open-time.net/post/2026/11/29/Calendrier-de-lapres-semaine-48)
 - [Allo ? c’est Ginette !](https://open-time.net/post/2026/11/28/Allo-cest-Ginette-)
-- [Ça va plus vite et c’est tant mieux](https://open-time.net/post/2026/11/27/Ca-va-plus-vite-et-cest-tant-mieux)
-- [La pluie salée](https://open-time.net/post/2026/11/26/La-pluie-salee)
 <!-- BLOG-POST-LIST:END -->
