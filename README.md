@@ -9,9 +9,9 @@
 ### Latest news / Dernières nouvelles (in French)
 
 <!-- BLOG-POST-LIST:START -->
+- [Va falloir sévir](https://open-time.net/post/2026/12/04/Va-falloir-sevir)
 - [Section 504](https://open-time.net/post/2026/12/03/Section-504)
 - [Ah oui, quand même !](https://open-time.net/post/2026/12/02/Ah-oui-quand-meme-)
 - [De retour à l’opéra, bientôt](https://open-time.net/post/2026/12/01/De-retour-a-lopera-bientot)
 - [Et une barrette, une](https://open-time.net/post/2026/11/30/Et-une-barrette-une)
-- [Calendrier de l’après, semaine 48](https://open-time.net/post/2026/11/29/Calendrier-de-lapres-semaine-48)
 <!-- BLOG-POST-LIST:END -->
