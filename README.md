@@ -9,9 +9,9 @@
 ### Latest news / Dernières nouvelles (in French)
 
 <!-- BLOG-POST-LIST:START -->
+- [Les peurs](https://open-time.net/post/2026/12/08/Les-peurs)
 - [Pensée décalée](https://open-time.net/post/2026/12/07/Pensee-decalee)
 - [Quand ça veut pas](https://open-time.net/post/2026/12/06/Quand-ca-veut-pas)
 - [Mini PC - petit pas n° 7](https://open-time.net/post/2026/12/05/Mini-PC-petit-pas-n-7)
 - [Va falloir sévir](https://open-time.net/post/2026/12/04/Va-falloir-sevir)
-- [Section 504](https://open-time.net/post/2026/12/03/Section-504)
 <!-- BLOG-POST-LIST:END -->
