@@ -9,9 +9,9 @@
 ### Latest news / Dernières nouvelles (in French)
 
 <!-- BLOG-POST-LIST:START -->
+- [Sécurité web](https://open-time.net/post/2026/12/18/Securite-web)
 - [Not Loosing You](https://open-time.net/post/2026/12/17/Not-Loosing-You)
 - [Mini PC - petit pas n° 8](https://open-time.net/post/2026/12/16/Mini-PC-petit-pas-n-8)
 - [Minifier](https://open-time.net/post/2026/12/15/Minifier)
 - [Sécurité](https://open-time.net/post/2026/12/14/Securite)
-- [Wiki vers Markdown](https://open-time.net/post/2026/12/13/Wiki-vers-Markdown)
 <!-- BLOG-POST-LIST:END -->
