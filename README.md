@@ -9,9 +9,9 @@
 ### Latest news / Dernières nouvelles (in French)
 
 <!-- BLOG-POST-LIST:START -->
+- [En veux-tu en voilà](https://open-time.net/post/2026/12/24/En-veux-tu-en-voila)
 - [L’âge du code](https://open-time.net/post/2026/12/23/Lage-du-code)
 - [Talk soon](https://open-time.net/post/2026/12/22/Talk-soon)
 - [La feuille](https://open-time.net/post/2026/12/21/La-feuille)
 - [L’autre matin](https://open-time.net/post/2026/12/20/Lautre-matin)
-- [Et si ?](https://open-time.net/post/2026/12/19/Et-si-)
 <!-- BLOG-POST-LIST:END -->
